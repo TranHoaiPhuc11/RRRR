@@ -338,6 +338,184 @@ a:focus-visible{outline:3px solid #fff;outline-offset:4px}
   height: auto;
   display: block;
   margin: auto;
+}/* TỐI ƯU GIAO DIỆN ĐIỆN THOẠI */
+@media (max-width:760px){
+
+  .page{
+    background:#064b32!important;
+    min-height:100svh;
+  }
+
+  .hero{
+    display:flex!important;
+    flex-direction:column;
+    background:none!important;
+    min-height:0!important;
+    padding:0 0 12px!important;
+  }
+
+  /* Tiêu đề đơn vị */
+  .topline{
+    order:0;
+    display:block!important;
+    width:100%;
+  }
+
+  .unit{
+    width:100%!important;
+    max-width:100%!important;
+    text-align:center!important;
+    padding:10px 4px!important;
+    background:#003c29!important;
+    border:0!important;
+    border-bottom:2px solid #ffdf83!important;
+  }
+
+  .unit span{
+    font-size:clamp(9px,2.8vw,13px)!important;
+    line-height:1.4;
+  }
+
+  .unit strong{
+    font-size:clamp(11px,3.2vw,15px)!important;
+    line-height:1.4;
+  }
+
+  /* Banner hiển thị nguyên vẹn */
+  .hero::before{
+    content:"";
+    order:1;
+    display:block;
+    width:100%;
+    aspect-ratio:1672/941;
+    background:url("banner.png") center/contain no-repeat;
+  }
+
+  .greeting,.motto{
+    display:none!important;
+  }
+
+  /* Tên phần mềm */
+  .heading{
+    order:2;
+    width:100%!important;
+    margin:0!important;
+    padding:12px 6px!important;
+  }
+
+  .heading .main-title{
+    font-size:23px!important;
+  }
+
+  .heading h1{
+    font-size:14px!important;
+    line-height:1.4;
+    margin:6px auto!important;
+  }
+
+  /* Hai chức năng chính nằm ngang */
+  .features{
+    order:3;
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    width:100%!important;
+    gap:9px!important;
+    padding:0 10px!important;
+    margin:0!important;
+  }
+
+  .card{
+    display:flex!important;
+    flex-direction:column!important;
+    justify-content:space-between;
+    align-items:center;
+    gap:8px!important;
+    padding:10px 7px!important;
+    border-width:2px!important;
+    border-radius:14px!important;
+  }
+
+  .card-image{
+    width:82px!important;
+    height:82px!important;
+    margin:0 auto!important;
+    border-radius:10px!important;
+  }
+
+  .card-image img{
+    width:100%;
+    height:100%;
+    object-fit:contain!important;
+  }
+
+  .card-body{
+    width:100%!important;
+    align-items:center!important;
+    text-align:center;
+    gap:8px!important;
+    flex:1;
+    justify-content:space-between;
+  }
+
+  .card h2{
+    font-size:14px!important;
+    line-height:1.35!important;
+  }
+
+  .cta{
+    width:100%!important;
+    font-size:11px!important;
+    padding:7px 8px!important;
+  }
+
+  /* Ba chức năng bên dưới */
+  .quickbar{
+    grid-template-columns:1fr!important;
+    padding:10px!important;
+    gap:7px!important;
+  }
+
+  .quick{
+    min-height:50px!important;
+    padding:5px 8px!important;
+    border-radius:10px!important;
+    gap:9px!important;
+  }
+
+  .quick img{
+    width:40px!important;
+    height:40px!important;
+    object-fit:contain!important;
+  }
+
+  .quick h3{
+    font-size:11px!important;
+    line-height:1.3;
+  }
+
+  .quick-arrow{
+    width:21px!important;
+    height:21px!important;
+  }
+
+  /* Chân trang */
+  .footer{
+    padding:8px!important;
+    gap:6px!important;
+  }
+
+  .footer-motto{
+    font-size:22px!important;
+  }
+
+  .footer-motto img{
+    max-width:220px!important;
+    height:auto!important;
+  }
+
+  .date-line,.status{
+    font-size:9px!important;
+  }
 }</style>
 <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet"></head>
 <body>
